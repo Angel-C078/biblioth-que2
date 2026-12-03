@@ -30,3 +30,5 @@ class User extends Authenticatable
         ];
     }
 }
+
+//Un utilisateur peut importer un ou plusieur livre
