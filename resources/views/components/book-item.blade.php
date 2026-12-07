@@ -5,9 +5,9 @@
                             <i class="fas fa-sun"></i>
                         </div>
                         <div class="book-details">
-                            <div class="book-title">Dune</div>
-                            <div class="book-author">Frank Herbert</div>
-                            <div class="book-category">Science-fiction</div>
+                            <div class="book-title">{{ $book->title }}</div>
+                            <div class="book-author">{{ $book->author }}</div>
+                            <div class="book-category">{{ $book->isbn }}</div>
                             <div class="stock">3 exemplaires</div>
                         </div>
                     </div>

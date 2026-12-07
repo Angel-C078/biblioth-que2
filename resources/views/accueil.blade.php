@@ -10,7 +10,13 @@
             <x-category/>
              <div class="catalog-list">
                 <!--Affichage de la liste des livres disponibles-->
-                <x-book-item/>
+                @forelse ( $books as $book )
+                 <x-book-item :book="$book"/>   
+                @empty
+                    aucun livre
+                @endforelse
+                
+
 
              </div>
         </section>

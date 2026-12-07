@@ -8,11 +8,13 @@ use Illuminate\View\Component;
 
 class BookItem extends Component
 {
+    public $book=[];
     /**
      * Create a new component instance.
      */
-    public function __construct()
+    public function __construct($book)
     {
+        $this->book=$book;
         //
     }
 
