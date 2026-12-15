@@ -13,6 +13,7 @@
                     </div>
                     <div style="display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap;">
                         <div class="status disponible">Disponible</div>
-                        <button class="btn-emprunter">Emprunter</button>
+                        <a href="{{ route('book.reservation', $book) }}" class="btn-emprunter">Emprunter</a>
+                        
                     </div>
                 </div>
